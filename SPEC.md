@@ -1,7 +1,7 @@
 # SPEC — ajedrez-recorrido-caballo (el recorrido del caballo)
 
 ## Fuente (solo interna, NO en vídeo ni texto de publicación)
-- mathswithmuza, IG `DgiL0ubRg5T`, 2026-12-04. Reel
+- mathswithmuza, IG, 2026-12-04. Reel
   «The Knight's Tour», verificado en pantalla 2026-12-07
   20:41–20:53: ~26,6 s, fondo negro, título «Will it Visit
   Every Square», tablero 8×8 verde/crema sin números, caballo

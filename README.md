@@ -20,4 +20,4 @@ La pista instrumental se sintetiza en `audio.py` para este vídeo, sin muestras 
 
 ## Referencia interna de la serie
 
-mathswithmuza, reel de Instagram `DgiL0ubRg5T`, 4 de diciembre de 2026 («The Knight's Tour», 11.º vídeo del paquete de ajedrez de Reox Lab). Esta referencia es exclusivamente interna y no aparece en el vídeo ni en el texto de publicación.
+mathswithmuza, 4 de diciembre de 2026 («The Knight's Tour», 11.º vídeo del paquete de ajedrez de Reox Lab). Esta referencia es exclusivamente interna y no aparece en el vídeo ni en el texto de publicación.
